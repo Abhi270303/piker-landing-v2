@@ -1,0 +1,32 @@
+/* Responsive utilities that work alongside Tailwind */
+
+/* Hide on mobile, show on desktop */
+@media (min-width: 768px) {
+  .md\:flex {
+    display: flex !important;
+  }
+  .md\:block {
+    display: block !important;
+  }
+  .md\:hidden {
+    display: none !important;
+  }
+  .md\:flex-row {
+    flex-direction: row !important;
+  }
+}
+
+/* Hide on desktop, show on mobile */
+@media (max-width: 767px) {
+  .hidden {
+    display: none !important;
+  }
+  .flex-col {
+    flex-direction: column !important;
+  }
+}
+
+/* Grid auto-fit utility */
+.grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
