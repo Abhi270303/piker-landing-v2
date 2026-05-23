@@ -86,7 +86,7 @@ export default function Hero() {
           href="https://app.piker.io"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-body"
+          className="font-body md:!top-6 md:!right-8 md:!px-[22px] md:!py-[10px] md:!text-[13px]"
           style={{
             position: 'absolute',
             top: '20px',
@@ -106,7 +106,6 @@ export default function Hero() {
             transition: 'background 200ms, border-color 200ms',
             backdropFilter: 'blur(8px)',
           }}
-          className="md:!top-6 md:!right-8 md:!px-[22px] md:!py-[10px] md:!text-[13px]"
           onMouseEnter={(e) => {
             e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
             e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.2)';
